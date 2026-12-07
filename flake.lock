@@ -21,11 +21,11 @@
     "hledger-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796187022,
-        "narHash": "sha256-H9FSK9S05NVZoNwePOh0pSPNtnti2VmzftvbvkVT240=",
+        "lastModified": 1796584154,
+        "narHash": "sha256-APe1Yk7SzgHa0bYO+wE3nZzJoE0inE4+yZflhoMUQX8=",
         "owner": "simonmichael",
         "repo": "hledger",
-        "rev": "d29e8674957f58d8df5ab519fe49a92e67e0beae",
+        "rev": "e67fe933ecccf5d52c0677adbf571887d070d1e1",
         "type": "github"
       },
       "original": {
